@@ -1,0 +1,154 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700&display=swap');
+
+/* reset */
+* {margin: 0;padding: 0; box-sizing: border-box;}
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, tbody, tfoot, thead, tr, th, td{margin:0;padding:0;}
+h1, h2, h3, h4, h5, h6 {font-weight: 700; font-size: inherit;}
+a {color: inherit; text-decoration: inherit;}
+img {vertical-align: middle;}
+a img {border: none;}
+li {list-style: none;}
+address, em, i {font-style: normal;}
+a:focus {outline: none}
+button:focus {outline: none}
+
+/* layout */
+body{font-family: 'Nanum Gothic'sans-serif;font-style: normal;color: #333;line-height: 1.25;}
+.wrap{position: relative;margin: 0 auto;overflow: hidden;}
+
+/* header */
+.innerheader{width: 90%;margin: 0 auto;display: flex;justify-content: space-between;height: 90px;align-items: center;}
+.innerheader .icon{width: 218px;display: flex;justify-content: space-between;}
+.innerheader .icon a{display: block;width: 100%;height: 100%;cursor: pointer;}
+.innerheader .logo a{display: block;width: 100%;height: 100%;cursor: pointer;}
+.innerheader .right{width: 245px;display: flex;justify-content: space-between;}
+.innerheader .right li{border: 1px solid #ddd;width: 46%;height: 45px;text-align: center;line-height: 45px;}
+.innerheader .right li a{display: block;width: 100%;height: 100%;}
+
+/* visual */
+.visual{background: #ddd;width: 100%;height: 90vh;position: relative;}
+.visual .img{width: 100%;height: 100%;}
+.visual .inner{position: absolute;left: 50%;top: 50%;transform: translate(-50%,-50%);width: 1280px;display: flex;justify-content: space-between;}
+.visual .inner .leftbox{width: 55%;}
+.visual .inner .leftbox h2{font-size: 50px;margin-bottom: 50px;}
+.visual .inner .leftbox p{font-size: 22px;margin-bottom: 50px;}
+.visual .inner .leftbox a{display: block;width: 160px;background: #000;color: #fff;text-align: center;padding: 20px 0;}
+.visual .inner .rightbox{width: 20%;}
+.visual .inner .rightbox .may{width: 145px;height: 145px;background: #f57454;border-radius: 50%;text-align: center;margin-bottom: 10px;}
+.visual .inner .rightbox .may .title{font-size: 55px;font-weight: 700;font-style: italic;padding-top: 15px;}
+.visual .inner .rightbox ul{margin-bottom: 30px;}
+.visual .inner .rightbox ul li{border-bottom: 1px solid#000;}
+.visual .inner .rightbox ul li a{font-size: 12px;letter-spacing: 5px;line-height: 50px;}
+.visual .inner .rightbox p.date{font-size: 54px;font-weight: bold;}
+
+/* 공통요소 */
+.inner{width: 1400px;margin: 0 auto;}
+.maintit{font-size: 40px;text-align: center;margin-bottom: 50px;}
+
+/* happy */
+.happy{padding: 120px 0 100px;}
+.happy .maintit span{color: #f57265;}
+.happy ul{display: flex;justify-content: space-between;}
+.happy ul li{width: 32.3%;background: #c5cdbe;}
+.happy ul li:nth-child(2){background: #e89690;}
+.happy ul li:nth-child(3){background: #dfcfc0;}
+.happy ul li a{display: block; padding: 50px 0 50px 30px;width: 100%;height: 100%;cursor: pointer;position: relative;}
+.happy ul li a:after{content:''; width: 63%;height: 2px;background: #ececec;position: absolute;right: 0;top: 63px;}
+.happy ul li:nth-child(2) a:after{width: 60%;}
+.happy ul li:nth-child(3) a:after{width: 43%;}
+.happy ul li a p{font-size: 19px;margin-bottom: 30px;}
+.happy ul li a h3{font-size: 26px;margin-bottom: 70px;}
+.happy ul li a p.img{width: 380px;float: right;overflow: hidden;}
+.happy ul li a p.img img{width: 100%;transition: all 0.8s;}
+
+/* hover */
+.happy ul li a:hover p.img img{transform: scale(1.2);transform: all 0.3S;}
+
+/* smart */
+.smart{background: url(../img/section.jpg) no-repeat center/cover;padding:80px 0 ;} 
+.smart .maintit span{color: #425ca6;}
+.smart .inner .bottom{display: flex;justify-content: space-between;}
+.smart .inner .bottom .left{width: 30%;}
+.smart .inner .bottom .left li:nth-child(1) {margin-bottom: 10px;}
+.smart .inner .bottom .left li a{display: block;width: 100%;height: 100%;position: relative;}
+.smart .inner .bottom .left li a:before{content:'상품테스트' ;position: absolute;left: 40px;bottom: 40px;font-size: 16px;color: #fff;font-weight: bold;border-bottom:  5px solid#fff;padding-bottom: 25px;}
+.smart .inner .bottom .left li a img{width: 100%;}
+.smart .inner .bottom .left li a h3{position: absolute;left: 40%;top: 55%;color: #fff;font-size: 22px;line-height: 1.5;}
+
+.smart .inner .bottom .right{width: 68.5%;display: flex;}
+.smart .inner .bottom .right li{width: 50%;border-right:  1px solid#ddd;background: #fff;text-align: center;padding: 50px 0;}
+.smart .inner .bottom .right li:last-child{border-right: 0px solid#ddd;}
+.smart .inner .bottom .right li > p{font-size: 19px;font-weight: bold;border-top: 1px solid #dddb;border-bottom: 1px solid #ddd;margin: 0 auto 20px;padding: 10px;width: 30%;}
+.smart .inner .bottom .right li a{display: block;width: 100%;height: 100%;}
+.smart .inner .bottom .right li a p.img{width:  200px;height: 200px;border-radius: 50%;overflow: hidden;margin: 0 auto 30px;}
+.smart .inner .bottom .right li a p.img img{width: 100%;transition: all 0.5s;}
+.smart .inner .bottom .right li a:hover p.img img{transform: scale(1.2);}
+
+/* news */
+.news{padding: 50px 0 200px;}
+.news .issue{display: flex;justify-content: space-between;}
+.news .issue li{width: 48%;border: 1px solid#000;width: 48%;background-image: url(../img/img_08.jpg);background-repeat: no-repeat;background-position: center;background-size: cover;padding: 80px 0 80px 50px;}
+.news .issue li:nth-child(2){background-image: url(../img/img_09.jpg);}
+.news .issue li h3{font-size: 24px;margin-bottom: 20px;}
+.news .issue li p{margin-bottom: 10px;}
+.news .issue li p .num{font-size: 14px;background: #7f8c97;display: inline-block;padding: 3px 7px;border-radius: 50%;margin-right: 5px;}
+
+.topbtn{background: #454554;display: block;width: 80px;height: 80px;color: #fff;border-radius: 50%;display: flex;justify-content: center;align-items: center;background-image: url(../img/arrow.JPG);background-repeat: no-repeat;background-position: 50% 13%;position: fixed;bottom: 27%;right: 5%;}
+
+/* footer */
+footer{background: #454545;color: #adadad;padding: 60px 0;}
+footer .inner{display: flex;justify-content: space-between;}
+footer .inner .address{width: 70%;line-height: 1.8;}
+footer .inner .address span{font-size: 14px;}
+footer .inner .flogo{margin-top: 30px;}
+
+
+/* animation */
+@keyframes slideup{
+    0%{transform: translateY(100px);opacity: 0;}
+    40%{transform: translateY(100px);opacity: 0;}
+    
+}
+.visual .inner.motion .leftbox h2{animation-name: slideup;animation-duration: 1s;}
+.visual .inner.motion .leftbox p{animation-name: slideup;animation-duration: 1.2s;}
+.visual .inner.motion .leftbox .btn{animation-name: slideup;animation-duration: 1.4s;}
+
+@keyframes scaleani{
+    0%{opacity: 0;transform: scale(0);}
+    30%{opacity: 0;transform: scale(0);}
+    80%{opacity: 1;transform: scale(1.2);}
+}
+.visual .inner.motion .rightbox .may{animation-name: scaleani;animation-duration: 1s;}
+
+@keyframes letterspc{
+    0%{opacity: 0;letter-spacing: -5px;}
+    30%{opacity: 0;letter-spacing: -5px;}
+}
+.visual .inner.motion .rightbox ul li a{animation-name:letterspc ;animation-duration: 1s;}
+.visual .inner.motion .rightbox ul li:nth-child(2) a{animation-duration: 1.2S;}
+.visual .inner.motion .rightbox ul li:nth-child(3) a{animation-duration: 1.4S;}
+.visual .inner.motion .rightbox p.date{animation-name: slideup;animation-duration: 1.5s;}
+
+.happy .inner.motion .maintit{animation-name: slideup;animation-duration: 1s;}
+.happy .inner.motion ul li{animation-name:slideup ;animation-duration: 1.2s;}
+.happy .inner.motion ul li:nth-child(2){ animation-duration: 1.4s;}
+.happy .inner.motion ul li:nth-child(3){ animation-duration: 1.6s;}
+
+@keyframes leftani{
+    0%{opacity: 0;transform: translateX(-100px);}
+    30%{opacity: 0;transform: translateX(-100px);}
+}
+.smart .inner.motion .maintit{animation-name: slideup;animation-duration: 1s;}
+.smart .inner.motion .bottom .left li:nth-child(1){animation-name: leftani;animation-duration: 1s;}
+.smart .inner.motion .bottom .left li:nth-child(2){animation-name: leftani;animation-duration: 1.2s;}
+.smart .inner.motion .bottom .right li:nth-child(1){animation-name: rightani;animation-duration: 1s;}
+.smart .inner.motion .bottom .right li:nth-child(2){animation-name: rightani;animation-duration: 1.2s;}
+
+@keyframes rightani{
+    0%{opacity: 0;transform: translateX(100px);}
+    30%{opacity: 0;transform: translateX(100px);}
+}
+
+.news .inner.motion .issue li:nth-child(1){animation-name: slideup;animation-duration: 1s;}
+.news .inner.motion .issue li:nth-child(2){animation-name: slideup;animation-duration: 1.2s;}
